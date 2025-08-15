@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GitHub Random Repository Finder</title>
+  <meta name="description" content="Pick a language and discover a random GitHub repository." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="container">
+    <div class="brand">
+      <img src="https://www.freeiconspng.com/uploads/github-icon-9.png" alt="" width="48" height="48" />
+      <h1>GitHub Repository Finder</h1>
+    </div>
+    <div class="right">
+      <label class="token-label">
+        <span>GitHub token (optional)</span>
+        <input id="tokenInput" type="password" placeholder="ghp_..." autocomplete="off" />
+      </label>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <div class="controls">
+        <label for="languageSelect" class="sr-only">Select a language</label>
+        <select id="languageSelect" aria-label="Programming language">
+          <option value="">Select a Language</option>
+        </select>
+      </div>
+
+      <div id="state" class="state state-empty" role="status" aria-live="polite">
+        <div class="placeholder">
+          <p>Please select a language</p>
+        </div>
+      </div>
+
+      <div id="card" class="card hidden" aria-hidden="true"></div>
+
+      <div class="actions">
+        <button id="refreshBtn" class="btn hidden" type="button">Refresh</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>
+      Built with the <a href="https://docs.github.com/en/rest/search/search?apiVersion=2022-11-28#search-repositories" target="_blank" rel="noreferrer">GitHub Search API</a>.
+      Rate limits apply—add a token above to raise limits.
+    </p>
+  </footer>
+
+  <script src="js/languages.js"></script>
+  <script src="js/app.js" type="module"></script>
+</body>
+</html>
