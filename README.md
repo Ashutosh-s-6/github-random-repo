@@ -43,7 +43,7 @@ github-random-repo/
 
 Clone this repository:
 
-git clone https://github.com/your-username/github-random-repo.git
+git clone https://github.com/Ashutosh-s-6/github-random-repo.git
 cd github-random-repo
 
 
